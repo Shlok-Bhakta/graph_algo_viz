@@ -25,3 +25,4 @@ Use `?screensaver&algorithms=` or `?screensaver&algos=` with a comma-separated l
 - `bellman-ford` - Bellman-Ford Shortest Path
 - `djikstra` - Dijkstra's Shortest Path
 - `astar` - A* Shortest Path
+- `bmssp` - Bounded Multiple Source Shortest Path

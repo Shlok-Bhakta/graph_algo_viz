@@ -7,6 +7,7 @@ import { Prim } from './prim';
 import { bellmanford } from './bellman-ford';
 import { Djikstra } from './djikstra';
 import { astar } from './astar';
+import { bmssp } from './bmssp';
 
 export const algorithms: AlgorithmMetadata[] = [
   {
@@ -71,6 +72,15 @@ export const algorithms: AlgorithmMetadata[] = [
     requiresSource: true,
     requiresSink: true,
     run: astar
+  },
+  {
+    id: 'bmssp',
+    name: 'BMSSP',
+    description: 'Bounded Multiple Source Shortest Path with recursive divide-and-conquer',
+    category: 'shortest-path',
+    requiresSource: true,
+    requiresSink: true,
+    run: bmssp
   },
   {
     id: 'random-edges',
